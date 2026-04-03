@@ -3,19 +3,19 @@ Built an end-to-end data pipeline using Databricks, PySpark, and SQL to clean, t
 
 # 🚀 Big Data Lakehouse Pipeline (Databricks + PySpark)
 
-## 📌 Project Overview
+## Project Overview
 This project demonstrates an end-to-end data pipeline built using Databricks, PySpark, and SQL. It processes raw data into clean and curated datasets and generates business insights.
 
-## 🏗️ Architecture
+## Architecture
 Data Source → Databricks → Data Cleaning → Transformation → Curated Tables → SQL Analytics
 
-## ⚙️ Tech Stack
+## Tech Stack
 - Databricks
 - PySpark
 - SQL
 - Unity Catalog
 
-## 🔄 Pipeline Steps
+## Pipeline Steps
 1. Data ingestion from CSV
 2. Data cleaning (null handling, deduplication)
 3. Data transformation
@@ -23,16 +23,16 @@ Data Source → Databricks → Data Cleaning → Transformation → Curated Tabl
 5. Storage as managed tables
 6. SQL-based analytics
 
-## 📊 Key Insights
+## Key Insights
 - Sales by city
 - Top product categories
 - Payment method analysis
 - Daily sales trends
 
-## 🚀 Future Improvements
+## Future Improvements
 - Integration with AWS S3
 - Real-time data processing
 - Dashboard visualization
 
-## 💬 Author
+## Author
 Saloni Sakhalkar
